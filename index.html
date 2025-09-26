@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Steal A Brainrot - Premium</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <img src="img/logo.png" alt="Steal A Brainrot">
+    </div>
+    <div class="search">
+        <path d="M21 21l-4.35-4.35" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <input placeholder="Buscar produto" aria-label="buscar" id="search-input">
+    </div>
+    <div class="cart">🛒</div>
+  </header>
+  
+  <main>
+    <section class="hero">
+      <div class="hero-title">
+        <div class="title">🧠 Steal A Brainrot</div>
+      </div>
+      <div class="banner">
+        <img src="img/banner.png" alt="Banner Steal A Brainrot">
+      </div>
+    </section>
+
+    <div class="pill">🦈・BRAINROTS</div>
+
+    <!-- AQUI VÃO OS PRODUTOS DINÂMICOS -->
+    <section class="grid" id="produtos-grid">
+      <!-- JavaScript vai preencher aqui automaticamente -->
+    </section>
+
+    <!-- INDICADOR DE CARREGAMENTO -->
+    <div id="carregando" class="carregando" style="display: none;">
+      <p>Carregando mais produtos...</p>
+    </div>
+  </main>
+  
+  <div class="float-wrap">
+    <div class="chat">💬</div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2023 Steal A Brainrot - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/produtos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html> 
